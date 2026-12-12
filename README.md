@@ -292,6 +292,3 @@ By participating, you agree to the [Code of Conduct](./CODE_OF_CONDUCT.md). Keep
 ## License
 
 MIT - see [LICENSE](./LICENSE).
-
-<!-- yummyseo link -->
-Also by the same maker: [ReadMyShelf](https://readmyshelf.com): Public bookshelf page you can share or embed
